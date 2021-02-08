@@ -3,5 +3,5 @@ Define minimal and maximal value
 
 `    let max, min;`
 
-    `max=Math.max(...numbers); //tri tecky - proto vsechny cisv poli numbers`
+    `max=Math.max(...numbers); //three dots - for all numbers in array - numbers`
     `min=Math.min(...numbers);`
