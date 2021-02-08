@@ -35,6 +35,8 @@
     `}`
 
 ### Sending value
+![](https://i.gifer.com/7Stb.gif)
+
     `function send()`
     `{`
     `var yournumber=Number(document.getElementById("input_number").value);`
