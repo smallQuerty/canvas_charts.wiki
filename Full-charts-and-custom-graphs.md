@@ -1,4 +1,7 @@
 ### Delete value from chart
+
+![](https://www.codegrepper.com/codeimages/reset-input-field-js.png)
+
     `function deleteit()`
     `{`
     `var item=document.getElementById("item").value;`
@@ -6,6 +9,9 @@
     `drawchart();`
 
 ### Average for values in chart
+
+![](https://miro.medium.com/max/2400/1*qbJR3QhBe8rFaHceT9IiAQ.png)
+
     `var numberpool=[];`
     `function average()`
     `{`
@@ -35,7 +41,6 @@
     `}`
 
 ### Sending value
-![](https://i.gifer.com/7Stb.gif)
 
     `function send()`
     `{`
