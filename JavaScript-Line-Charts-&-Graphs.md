@@ -72,14 +72,14 @@ After creating canvas, you can make chart from your data or from new data insert
       `x=100;`
     `}`
     
-        `obsah.lineTo(x,700-yourvector[i]);`
-        `obsah.stroke();`
-        `obsah.beginPath();`
-        `obsah.arc(x,700-yourvector[i],4,0,2*Math.PI);`
-        `obsah.stroke();`
-        `obsah.fillStyle="black";`
-        `obsah.fill();`
-        `obsah.moveTo(x,700-yourvector[i]);`
+        `content.lineTo(x,700-yourvector[i]);`
+        `content.stroke();`
+        `content.beginPath();`
+        `content.arc(x,700-yourvector[i],4,0,2*Math.PI);`
+        `content.stroke();`
+        `content.fillStyle="black";`
+        `content.fill();`
+        `content.moveTo(x,700-yourvector[i]);`
 
 `    x+=100;`
     
