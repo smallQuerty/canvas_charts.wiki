@@ -1,16 +1,15 @@
 ![](https://i.stack.imgur.com/5XzX8.png)  
    
-<link rel="stylesheet" href="style.css">  
-  
-<head>  
-    <button onClick="zacit()">Zasednout ke stolu</button>  
-    <button onClick="odejit()">Odejít</button>  
-    <br>  
-    <input placeholder="Položka" id = "polozka">  
-    <button onClick = "zaplatit_vybrane()">Zaplatit vybrané</button>  
-    <button onClick = "zaplatit_vse()">Zaplatit všechno</button>  
-    <p id = "ucet"></p>
-</head>
+
+`<head>  `
+    `<button onClick="zacit()">Zasednout ke stolu</button>  `
+    `<button onClick="odejit()">Odejít</button>  `
+    `<br>  `
+    `<input placeholder="Položka" id = "polozka">  `
+    `<button onClick = "zaplatit_vybrane()">Zaplatit vybrané</button>  `
+    `<button onClick = "zaplatit_vse()">Zaplatit všechno</button>  `
+    `<p id = "ucet"></p>`
+`</head>`
   
 ![](https://tipsmake.com/data/images/how-to-code-an-alert-with-a-variable-using-javascript-picture-1-0zcMMgUpq.png)  
   
