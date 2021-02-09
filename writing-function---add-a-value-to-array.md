@@ -2,12 +2,12 @@
    
 
 `<head>  `
-    `<button onClick="zacit()">Zasednout ke stolu</button>  `
-    `<button onClick="odejit()">Odejít</button>  `
+    `<button onClick="zacit()">some data</button>  `
+    `<button onClick="odejit()">endit</button>  `
     `<br>  `
     `<input placeholder="Položka" id = "polozka">  `
-    `<button onClick = "zaplatit_vybrane()">Zaplatit vybrané</button>  `
-    `<button onClick = "zaplatit_vse()">Zaplatit všechno</button>  `
+    `<button onClick = "zaplatit_vybrane()">payforit</button>  `
+    `<button onClick = "zaplatit_vse()">payall</button>  `
     `<p id = "ucet"></p>`
 `</head>`
   
